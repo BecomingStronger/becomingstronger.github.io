@@ -293,6 +293,7 @@ footer a{color:var(--md-sys-color-primary);cursor:pointer}
       <a data-tab="about">About</a>
       <a data-tab="blog">Blog</a>
       <a data-tab="portfolio">Portfolio</a>
+      <a data-tab="tools">Tools and Resources</a>
       <a data-tab="calendar">Book a meeting</a>
       <a data-tab="events">Events</a>
     </nav>
@@ -470,6 +471,21 @@ footer a{color:var(--md-sys-color-primary);cursor:pointer}
 </div></div></section>
 
 <!-- ================= EVENTS ================= -->
+<section class="page" id="tools"><div class="page-body"><div class="wrap">
+  <div class="sec-head">
+    <h2>Tools and Resources</h2>
+    <p>Free tools and open data I built and keep up to date.</p>
+  </div>
+  <div class="projects-grid">
+    <div class="pcard feature">
+      <span class="kicker">Open data · updated daily</span>
+      <h3>Wi-Fi Scout: Kansas City work spots</h3>
+      <p>Which cafes, libraries and coworking spaces have Wi-Fi good enough for a video call? A forecast for about 400 venues from public records, checked by speed tests that anyone can run and add from the page.</p>
+      <a href="wifi-scout/" class="more">Find a work spot <span class="msym" aria-hidden="true">&#xe5c8;</span></a>
+    </div>
+  </div>
+</div></div></section>
+
 <section class="page" id="events"><div class="page-body"><div class="wrap">
   <div class="sec-head">
     <h2>Upcoming events</h2>
@@ -495,7 +511,7 @@ footer a{color:var(--md-sys-color-primary);cursor:pointer}
 
 <script>
 /* ---- tab router (hash-based; each page is an independent tab) ---- */
-var PAGES=['home','about','blog','portfolio','calendar','events'];
+var PAGES=['home','about','blog','portfolio','tools','calendar','events'];
 var titles={home:'Becoming Stronger',about:'About · Becoming Stronger',calendar:'Book a meeting · Becoming Stronger',events:'Events · Becoming Stronger',portfolio:'Portfolio · Becoming Stronger',
   blog:'Blog · Becoming Stronger'};
 function showTab(id){

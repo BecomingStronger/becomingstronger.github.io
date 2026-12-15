@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Wi-Fi Scout: work-spot Wi-Fi in Kansas City · Becoming Stronger</title>
+<meta name="description" content="Which Kansas City cafes, libraries and coworking spaces have Wi-Fi good enough for a video call: a forecast from public records, checked by speed tests that anyone can add.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://becomingstronger.github.io/wifi-scout/">
+<meta property="og:title" content="Wi-Fi Scout: work-spot Wi-Fi in Kansas City">
+<meta property="og:description" content="A forecast of the Wi-Fi at about 400 Kansas City work spots, checked by speed tests that anyone can add from the browser.">
+<meta name="theme-color" id="meta-theme" content="#FBF8F0">
+<script data-goatcounter="https://baes-theorem.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<script>
+(function(){var t=null;try{t=localStorage.getItem('bs-theme')}catch(e){}
+if(t!=='dark'&&t!=='light')t=window.matchMedia&&matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';
+document.documentElement.setAttribute('data-theme',t);
+document.addEventListener('DOMContentLoaded',function(){
+  var m=document.getElementById('meta-theme');
+  if(m)m.setAttribute('content',t==='dark'?'#000000':'#FBF8F0');
+});})();
+</script>
+<style>
+:root{
+  --paper:#FBF8F0;--paper-2:#F2EDDE;--ink:#1E2B22;--ink-soft:#4A5A4E;
+  --leaf:#3C6E47;--leaf-deep:#24492F;--gold:#E0A526;--terra:#C4623C;
+  --line:rgba(30,43,34,.16);--line-strong:rgba(30,43,34,.28);--maxw:1080px;
+}
+html{color-scheme:light}
+html[data-theme="dark"]{color-scheme:dark;
+  --paper:#000000;--paper-2:#0E0E0E;--ink:#EFE9DB;--ink-soft:#A9B4A6;
+  --leaf:#6CB27E;--leaf-deep:#2E5A3B;--gold:#E4B04A;--terra:#D97B52;
+  --line:rgba(239,233,219,.14);--line-strong:rgba(239,233,219,.26);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text",system-ui,"Segoe UI",Roboto,sans-serif;line-height:1.55;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Raleway",sans-serif;font-weight:600;line-height:1.15;letter-spacing:-.01em}
+a{color:var(--leaf-deep);text-decoration:none}
+[data-theme="dark"] a{color:var(--leaf)}
+a:hover{text-decoration:underline}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+button{font:inherit;color:inherit;background:none;border:none;cursor:pointer;padding:0}
+header.nav{position:sticky;top:0;z-index:50;background:var(--paper);border-bottom:1px solid var(--line)}
+.nav-in{display:flex;align-items:center;justify-content:space-between;height:62px;gap:14px}
+.brand{display:flex;align-items:center;gap:10px;font-family:"Raleway",sans-serif;font-weight:600;font-size:1.05rem;color:var(--ink)}
+.brand:hover{text-decoration:none}
+.nav-right{display:flex;align-items:center;gap:14px}
+.backlink{font-size:.9rem;font-weight:500;color:var(--ink-soft)}
+.theme-toggle{border:1px solid var(--line-strong);width:36px;height:36px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink-soft)}
+.theme-toggle:hover{color:var(--gold);border-color:var(--gold)}
+.theme-toggle .icon-sun{display:none}
+[data-theme="dark"] .theme-toggle .icon-sun{display:block}
+[data-theme="dark"] .theme-toggle .icon-moon{display:none}
+.head{padding:56px 0 10px}
+.eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--leaf);margin:0 0 12px}
+.head h1{font-size:clamp(1.9rem,4.5vw,2.9rem);margin:0 0 16px;max-width:880px}
+.head .sub{font-size:1.08rem;color:var(--ink-soft);max-width:800px;margin:0 0 12px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));border:1px solid var(--line-strong);margin:26px 0 0}
+.stat{padding:14px 16px;border-right:1px solid var(--line)}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-family:"Raleway",sans-serif;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+section{margin:54px 0 0}
+section h2{font-size:1.5rem;margin:0 0 6px}
+.secsub{font-size:.92rem;color:var(--ink-soft);margin:0 0 20px;max-width:800px}
+.filters{position:sticky;top:62px;z-index:40;background:var(--paper);border-bottom:1px solid var(--line);padding:12px 0}
+.filters-in{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.kinds{display:inline-flex;flex-wrap:wrap;border:1px solid var(--line-strong)}
+.kinds button{padding:8px 12px;font-size:.85rem;color:var(--ink-soft);border-right:1px solid var(--line)}
+.kinds button:last-child{border-right:none}
+.kinds button.on{background:var(--paper-2);color:var(--ink);font-weight:600}
+input[type=search],input[type=text],select,textarea{padding:8px 8px;border:1px solid var(--line-strong);background:var(--paper);color:var(--ink);font:inherit;font-size:.88rem;border-radius:0;outline:none}
+input:focus,select:focus,textarea:focus{border-color:var(--gold)}
+label.chk{font-size:.85rem;color:var(--ink-soft);display:inline-flex;gap:6px;align-items:center}
+.count-note{font-size:.8rem;color:var(--ink-soft);margin-left:auto;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:.88rem;border:1px solid var(--line-strong)}
+th{text-align:left;font-weight:600;font-size:.76rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft);padding:10px 12px;border-bottom:1px solid var(--line-strong);background:var(--paper-2);cursor:pointer;white-space:nowrap}
+th.num,td.num{text-align:right;font-variant-numeric:tabular-nums}
+td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+td small{display:block;color:var(--ink-soft);font-size:.76rem}
+.chip{display:inline-block;border:1px solid var(--line-strong);padding:2px 8px;font-size:.72rem;font-weight:600;white-space:nowrap}
+.chip.meas{border-color:var(--leaf);color:var(--leaf)}
+.chip.closed{border-color:var(--terra);color:var(--terra)}
+.btn{display:inline-block;border:1px solid var(--leaf);color:var(--leaf-deep);padding:9px 16px;font-weight:600;font-size:.9rem}
+[data-theme="dark"] .btn{color:var(--leaf)}
+.btn.solid{background:var(--leaf-deep);border-color:var(--leaf-deep);color:#FBF8F0}
+.btn:disabled{opacity:.45;cursor:default}
+.panel{border:1px solid var(--line-strong);border-left:3px solid var(--leaf);padding:18px 20px;max-width:820px}
+.panel .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+.panel .row > *{flex:1 1 220px;min-width:0;max-width:100%}
+.panel p{margin:0 0 10px;font-size:.92rem}
+.result{font-variant-numeric:tabular-nums;font-size:1.05rem;margin:8px 0}
+.msg{font-size:.88rem;color:var(--ink-soft);min-height:1.3em}
+.msg.err{color:var(--terra)}
+.hidden{display:none!important}
+.prose{max-width:820px;font-size:.95rem}
+.prose p{margin:0 0 13px}
+.prose ul{padding-left:20px}
+.prose li{margin:0 0 7px}
+footer{border-top:1px solid var(--line);margin-top:64px;padding:22px 0 30px;font-size:.82rem;color:var(--ink-soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between}
+@media(max-width:760px){.hide-sm{display:none}td,th{padding:8px}th{letter-spacing:0;font-size:.7rem;white-space:normal}.brand span.bt{display:none}.backlink{white-space:nowrap;font-size:.84rem}.filters{position:static}}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="../index.html">
+      <svg width="30" height="26" viewBox="0 0 280 243" aria-hidden="true">
+        <path fill="#1C3A25" stroke="#1C3A25" stroke-width="9" stroke-linejoin="miter" d="M55.06 182.44 80.69 182.56 151.22 59.84 252.22 228.15 264.77 205.26 151.56 13.25Z"/>
+        <path fill="#2E5A3B" stroke="#2E5A3B" stroke-width="9" stroke-linejoin="miter" d="M15.63 206.06 27.5 228.44 252.3 228.28 151.23 59.86 138.55 81.93 211.73 205.93Z"/>
+        <path fill="#437A50" stroke="#437A50" stroke-width="9" stroke-linejoin="miter" d="M124.06 12.99 15.64 206.03 211.76 205.97 197.88 182.51 54.95 182.53 151.67 13.25Z"/>
+      </svg>
+      <span class="bt">Becoming Stronger</span>
+    </a>
+    <div class="nav-right">
+      <a class="backlink" href="../index.html#tools">← Tools and Resources</a>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+        <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="4.4" stroke="currentColor" stroke-width="1.8"/><path d="M12 2.5v2.4M12 19.1v2.4M2.5 12h2.4M19.1 12h2.4M5.3 5.3l1.7 1.7M17 17l1.7 1.7M18.7 5.3 17 7M7 17l-1.7 1.7" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="head">
+    <p class="eyebrow">Tools and Resources · Kansas City</p>
+    <h1>Wi-Fi Scout: where the Wi-Fi is good enough to work</h1>
+    <p class="sub">A good session here means Wi-Fi you can use as a visitor, at least <span id="need">25 Mbps down and 5 up</span>, with no dropouts: enough for a video call with screen share. Each venue has a forecast from public records, and speed tests from people on site replace the forecast as they come in.</p>
+    <div class="stats" id="stats"></div>
+  </div>
+
+  <section id="test">
+    <h2>Test this Wi-Fi</h2>
+    <p class="secsub">At a cafe, library or coworking space? Run a speed test from this page and add it to the list. It takes about 30 seconds and moves approximately 50 MB.</p>
+    <div class="panel">
+      <div class="row">
+        <select id="venue-pick" aria-label="Venue"><option value="">Choose the venue you are at</option></select>
+        <button class="btn" id="locate" type="button">Find venues near me</button>
+      </div>
+      <p><a href="#" id="new-venue-link">The venue is not on the list</a></p>
+      <div id="new-venue" class="hidden">
+        <div class="row">
+          <input type="text" id="nv-name" placeholder="Venue name" maxlength="120">
+          <input type="text" id="nv-address" placeholder="Street address" maxlength="200">
+          <select id="nv-kind" aria-label="Kind of venue"></select>
+        </div>
+      </div>
+      <div class="row"><input type="text" id="note" placeholder="Optional note (where you sat, a password on the receipt)" maxlength="280"></div>
+      <div id="turnstile"></div>
+      <div class="row" style="flex:0 0 auto">
+        <button class="btn solid" id="run" type="button" style="flex:0 0 auto">Run the speed test</button>
+        <button class="btn hidden" id="send" type="button" style="flex:0 0 auto">Add my result to the list</button>
+      </div>
+      <div class="result" id="result"></div>
+      <div class="msg" id="msg"></div>
+      <p class="msg">The test runs against Cloudflare's speed-test servers. Your result is stored with the date only: no time, no IP address and no account. Location is used in your browser only, to suggest venues and to mark the result as on site; it is not sent.</p>
+    </div>
+  </section>
+
+  <section id="list">
+    <h2>Venues</h2>
+    <p class="secsub">Sorted by the chance of a good session. A venue with speed tests uses the tests; the others use the forecast. Click a column heading to sort.</p>
+  </section>
+</main>
+
+<div class="filters">
+  <div class="wrap filters-in">
+    <div class="kinds" id="kinds" role="group" aria-label="Kinds of venue"></div>
+    <input type="search" id="q" placeholder="Search name or address" aria-label="Search">
+    <label class="chk"><input type="checkbox" id="only-meas"> Tested only</label>
+    <span class="count-note" id="count"></span>
+  </div>
+</div>
+
+<div class="wrap">
+  <div class="tblwrap"><table id="tbl">
+    <thead><tr>
+      <th data-k="name">Venue</th>
+      <th data-k="kind" class="hide-sm">Kind</th>
+      <th data-k="rank" class="num">Good session</th>
+      <th data-k="meas" class="num">Tested down / up</th>
+      <th data-k="fc" class="num hide-sm">Forecast download</th>
+    </tr></thead>
+    <tbody></tbody>
+  </table></div>
+
+  <section id="method">
+    <h2>Method</h2>
+    <div class="prose">
+      <p>No public source measures the Wi-Fi inside a venue. The forecast combines records that each constrain one part of the chain from the line into the building, through the router, to the people who share it: the FCC broadband map, Ookla's quarterly open speed-test tiles, the access points that Apple's location database places at the address, library E-Rate contracts, WiGLE, and what people say on Reddit and laptopfriendly.co. A simulation draws that chain many times and counts the draws that make a good session.</p>
+      <p>The numbers inside the simulation (typical plan speeds, devices at a busy hour, the chance of a speed cap) are estimates, not values fitted to data. That is why the speed tests matter: a venue with tests is ranked by the share of its tests that met the needed speeds, and the forecast is checked against those tests in the open.</p>
+      <p id="validation"></p>
+      <ul>
+        <li>A test with a position check from the browser counts fully. A test without one counts half, because it can come from somewhere else.</li>
+        <li>Each value is a median, so one slow seat or one false entry cannot move a venue much.</li>
+        <li>Homes and other residences are never on the list.</li>
+      </ul>
+      <p>Code and full method: <a href="https://github.com/BaesTheorem/wifi-scout">github.com/BaesTheorem/wifi-scout</a> (MIT). Data: <a href="data.csv">data.csv</a> and <a href="data.json">data.json</a> (CC BY 4.0). The page updates daily.</p>
+    </div>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <span>Wi-Fi Scout by Alex Hedtke · <span id="updated"></span></span>
+    <span><a href="../index.html#tools">More tools</a> · <a href="https://github.com/BaesTheorem/wifi-scout/issues">Corrections welcome</a></span>
+  </div>
+</footer>
+
+<script type="module">
+import SpeedTest from './vendor/speedtest.js';
+
+const $ = (s) => document.querySelector(s);
+const el = (tag, props = {}, ...kids) => { const e = document.createElement(tag); Object.assign(e, props); for (const k of kids) e.append(k); return e; };
+const KIND_NAMES = { cafe: 'Cafes', library: 'Libraries', coworking: 'Coworking', bookstore: 'Bookstores', hotel: 'Hotels', other: 'Other' };
+const fold = (t) => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+const pct = (p) => `${Math.round(p * 100)}%`;
+const mb = (x) => (x === null || x === undefined) ? '?' : (x >= 100 ? Math.round(x) : Math.round(x * 10) / 10);
+
+let DATA = null, sortKey = 'rank', sortDir = -1, here = null, measured = null;
+const on = new Set();
+
+function metersBetween(a, b) {
+  const R = 6371000, r = Math.PI / 180;
+  const dLat = (b.lat - a.lat) * r, dLon = (b.lon - a.lon) * r;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a.lat * r) * Math.cos(b.lat * r) * Math.sin(dLon / 2) ** 2;
+  return 2 * R * Math.asin(Math.sqrt(h));
+}
+
+function render() {
+  const q = fold($('#q').value.trim());
+  const only = $('#only-meas').checked;
+  let rows = DATA.venues.filter((v) => on.has(v.kind) && (!only || v.measured) &&
+    (!q || fold(`${v.name} ${v.address}`).includes(q)));
+  const key = { name: (v) => v.name.toLowerCase(), kind: (v) => v.kind, rank: (v) => v.rank_p_good,
+                meas: (v) => v.measured ? v.measured.down : -1, fc: (v) => v.forecast.down.p50 }[sortKey];
+  rows.sort((a, b) => (key(a) > key(b) ? 1 : key(a) < key(b) ? -1 : 0) * sortDir);
+  const tb = $('#tbl tbody');
+  tb.replaceChildren(...rows.map((v) => {
+    const name = el('td', {}, el('strong', { textContent: v.name }), el('small', { textContent: v.address }));
+    if (v.closed) name.append(' ', el('span', { className: 'chip closed', textContent: 'closed' }));
+    const rank = el('td', { className: 'num' }, pct(v.rank_p_good));
+    rank.append(el('small', {}, v.basis === 'measured' ? el('span', { className: 'chip meas', textContent: 'tested' }) : `forecast, ${v.forecast.confidence} confidence`));
+    const m = v.measured;
+    const meas = el('td', { className: 'num' }, m ? `${mb(m.down)} / ${mb(m.up)}` : '');
+    if (m) meas.append(el('small', { textContent: `${m.runs} test${m.runs > 1 ? 's' : ''}${m.crowd ? `, ${m.crowd} from visitors` : ''} · ${m.last_month}` }));
+    const d = v.forecast.down;
+    const fc = el('td', { className: 'num hide-sm' }, `${mb(d.p50)} Mbps`, el('small', { textContent: `range ${mb(d.p10)} to ${mb(d.p90)}` }));
+    return el('tr', {}, name, el('td', { className: 'hide-sm', textContent: v.kind }), rank, meas, fc);
+  }));
+  $('#count').textContent = `${rows.length} of ${DATA.venues.length} venues`;
+}
+
+function setup() {
+  const n = DATA.need;
+  $('#need').textContent = `${n.down} Mbps down and ${n.up} up`;
+  $('#updated').textContent = `updated ${DATA.updated}`;
+  const tested = DATA.venues.filter((v) => v.measured).length;
+  const val = DATA.validation;
+  $('#stats').replaceChildren(
+    el('div', { className: 'stat' }, el('b', { textContent: DATA.venues.length }), el('span', { textContent: 'venues with a forecast' })),
+    el('div', { className: 'stat' }, el('b', { textContent: tested }), el('span', { textContent: 'venues with speed tests' })),
+    el('div', { className: 'stat' }, el('b', { textContent: DATA.runs.total }), el('span', { textContent: `speed tests, ${DATA.runs.crowd} from visitors` })),
+    el('div', { className: 'stat' }, el('b', { textContent: val.measured_venues ? `${val.inside_80} of ${val.measured_venues}` : 'none yet' }),
+       el('span', { textContent: 'tested venues inside the forecast range' })));
+  $('#validation').textContent = val.measured_venues
+    ? `Check so far: ${val.inside_80} of ${val.measured_venues} tested venues fell inside the forecast's 10% to 90% download range (a calibrated forecast gets 8 of 10)` +
+      (val.rank_correlation !== null ? `, and the rank correlation between forecast and tested download is ${val.rank_correlation}.` : '.') +
+      ' With this few venues, the check says little yet. Each new test makes it stronger.'
+    : 'No venue has a speed test yet, so the forecast is not checked.';
+  for (const k of DATA.kinds) {
+    on.add(k);
+    const b = el('button', { type: 'button', className: 'on', textContent: KIND_NAMES[k] || k });
+    b.addEventListener('click', () => { on.has(k) ? on.delete(k) : on.add(k); b.classList.toggle('on', on.has(k)); render(); });
+    $('#kinds').append(b);
+  }
+  for (const th of document.querySelectorAll('th[data-k]')) {
+    th.addEventListener('click', () => { const k = th.dataset.k; sortDir = sortKey === k ? -sortDir : (k === 'name' || k === 'kind' ? 1 : -1); sortKey = k; render(); });
+  }
+  $('#q').addEventListener('input', render);
+  $('#only-meas').addEventListener('change', render);
+  fillVenues(DATA.venues.filter((v) => !v.closed).slice().sort((a, b) => a.name.localeCompare(b.name)));
+  for (const k of Object.keys(KIND_NAMES)) $('#nv-kind').append(el('option', { value: k, textContent: KIND_NAMES[k] }));
+  if (DATA.turnstile_sitekey) {
+    const s = el('script', { src: 'https://challenges.cloudflare.com/turnstile/v0/api.js?onload=wsTurnstile', async: true });
+    window.wsTurnstile = () => window.turnstile.render('#turnstile', { sitekey: DATA.turnstile_sitekey });
+    document.head.append(s);
+  }
+  render();
+}
+
+function fillVenues(list, label) {
+  const sel = $('#venue-pick');
+  sel.replaceChildren(el('option', { value: '', textContent: label || 'Choose the venue you are at' }),
+    ...list.map((v) => el('option', { value: v.id, textContent: here ? `${v.name} (${Math.round(metersBetween(here, v))} m)` : `${v.name}, ${v.address}` })));
+}
+
+$('#locate').addEventListener('click', () => {
+  if (!navigator.geolocation) { msg('This browser cannot give a position. Choose from the list.', true); return; }
+  msg('Finding your position (it stays in this browser) ...');
+  navigator.geolocation.getCurrentPosition((p) => {
+    here = { lat: p.coords.latitude, lon: p.coords.longitude };
+    const near = DATA.venues.filter((v) => !v.closed).map((v) => [metersBetween(here, v), v]).sort((a, b) => a[0] - b[0]).slice(0, 12).map((x) => x[1]);
+    fillVenues(near, 'Venues nearest to you');
+    if (near.length && metersBetween(here, near[0]) < 150) $('#venue-pick').value = near[0].id;
+    msg('');
+  }, () => msg('No position. Choose from the list.', true), { enableHighAccuracy: true, timeout: 15000 });
+});
+
+$('#new-venue-link').addEventListener('click', (e) => { e.preventDefault(); $('#new-venue').classList.toggle('hidden'); });
+
+function msg(t, err) { $('#msg').textContent = t; $('#msg').classList.toggle('err', Boolean(err)); }
+
+$('#run').addEventListener('click', () => {
+  $('#run').disabled = true; $('#send').classList.add('hidden'); measured = null;
+  msg('Testing. Keep this tab open ...');
+  // No packet-loss step (it needs a TURN server), and no copy of the result to Cloudflare's own logs.
+  const engine = new SpeedTest({ autoStart: false, logAimApiUrl: null,
+    measurements: [{ type: 'latency', numPackets: 2 }, { type: 'download', bytes: 1e5, count: 1, bypassMinDuration: true },
+      { type: 'latency', numPackets: 20 }, { type: 'download', bytes: 1e5, count: 9 }, { type: 'download', bytes: 1e6, count: 8 },
+      { type: 'upload', bytes: 1e5, count: 8 }, { type: 'upload', bytes: 1e6, count: 6 }, { type: 'download', bytes: 1e7, count: 6 },
+      { type: 'upload', bytes: 1e7, count: 4 }] });
+  engine.onResultsChange = () => {
+    const s = engine.results.getSummary();
+    $('#result').textContent = `${mb((s.download || 0) / 1e6)} Mbps down · ${mb((s.upload || 0) / 1e6)} Mbps up` + (s.latency ? ` · ${Math.round(s.latency)} ms` : '');
+  };
+  engine.onFinish = (results) => {
+    const s = results.getSummary();
+    measured = { down_mbps: (s.download || 0) / 1e6, up_mbps: (s.upload || 0) / 1e6, rtt_ms: s.latency ?? null, jitter_ms: s.jitter ?? null };
+    $('#run').disabled = false; $('#send').classList.remove('hidden');
+    msg('Done. Check the venue above, then add your result.');
+  };
+  engine.onError = (e) => { $('#run').disabled = false; msg(`The test stopped: ${e}`, true); };
+  engine.play();
+});
+
+$('#send').addEventListener('click', async () => {
+  if (!measured) return;
+  const body = { ...measured, method: 'browser', note: $('#note').value };
+  const newOpen = !$('#new-venue').classList.contains('hidden') && $('#nv-name').value.trim();
+  if (newOpen) {
+    body.new_venue = { name: $('#nv-name').value, address: $('#nv-address').value, kind: $('#nv-kind').value };
+    body.on_site = false;
+  } else {
+    const v = DATA.venues.find((x) => x.id === $('#venue-pick').value);
+    if (!v) { msg('Choose the venue first.', true); return; }
+    body.venue_id = v.id;
+    if (here) { const d = metersBetween(here, v); body.on_site = d <= 150; body.distance_m = Math.round(d); } else body.on_site = false;
+  }
+  if (window.turnstile && DATA.turnstile_sitekey) body.turnstile_token = window.turnstile.getResponse();
+  $('#send').disabled = true;
+  try {
+    const r = await fetch(`${DATA.api}/api/submit`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) });
+    const d = await r.json().catch(() => ({}));
+    if (r.ok) { msg(newOpen ? 'Thank you. The new venue appears after a review.' : 'Thank you. Your test appears on the list within a day.'); $('#send').classList.add('hidden'); }
+    else msg(d.error || `Not sent (HTTP ${r.status}).`, true);
+  } catch { msg('Not sent: no connection to the list server.', true); }
+  $('#send').disabled = false;
+});
+
+function setTheme(t, save) {
+  document.documentElement.setAttribute('data-theme', t);
+  const m = document.getElementById('meta-theme');
+  if (m) m.setAttribute('content', t === 'dark' ? '#000000' : '#FBF8F0');
+  if (save) { try { localStorage.setItem('bs-theme', t); } catch (e) { /* private mode */ } }
+}
+$('#theme-toggle').addEventListener('click', () => setTheme(document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark', true));
+
+fetch('data.json').then((r) => r.json()).then((d) => { DATA = d; setup(); })
+  .catch(() => { $('#count').textContent = 'The data did not load. Reload the page.'; });
+</script>
+</body>
+</html>
