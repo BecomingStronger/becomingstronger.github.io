@@ -10,6 +10,7 @@ southeast-branch-kansas-city-public-libr-cd50,Southeast Branch Kansas City Publi
 kansas-city-public-library-westport-bran-7ed6,Kansas City Public Library - Westport Branch,118 Westport Road,library,39.05463,-94.58833,0.861,forecast,0,0,,,,0.861,29.3,110.0,297.7,81.8,high,False
 messenger-coffee-co-ibis-bakery-5d71,Messenger Coffee Co. + Ibis Bakery,1624 Grand Boulevard,cafe,39.09349,-94.58151,0.803,forecast,0,0,,,,0.803,23.9,153.4,303.8,47.9,high,False
 sway-coffee-roasters-16fc,Sway Coffee Roasters,2700 W 43rd Ave,cafe,39.05046,-94.61675,0.798,forecast,0,0,,,,0.798,21.6,151.0,304.3,66.3,medium,False
+anchor-island-coffee-1fe5,Anchor Island Coffee,4101 Troost Avenue,cafe,39.0524,-94.57212,0.793,forecast,0,0,,,,0.793,21.2,136.5,287.6,71.0,high,False
 kansas-city-kansas-public-library-south--6225,"Kansas City, Kansas Public Library - South Branch Library",3104 Strong Avenue,library,39.07581,-94.66491,0.788,forecast,0,0,,,,0.788,13.4,86.7,269.9,75.1,medium,False
 thou-mayest-df64,Thou Mayest,412 Delaware St,cafe,39.1084,-94.58445,0.787,forecast,0,0,,,,0.787,19.3,139.4,282.1,75.6,high,False
 the-roasterie-1a2c,The Roasterie,1204 W 27th St,cafe,39.07912,-94.59849,0.783,forecast,0,0,,,,0.783,20.0,147.9,306.1,52.7,high,False
@@ -17,8 +18,7 @@ mildred-s-43f0,Mildred's,1901 Wyandotte Street,cafe,39.09082,-94.58585,0.768,for
 hi-hat-coffee-b5ac,Hi Hat Coffee,5012 State Line Rd,cafe,39.03711,-94.60762,0.768,forecast,0,0,,,,0.768,17.2,70.9,174.9,28.3,high,False
 broadway-cafe-97d7,Broadway Cafe,4106 Broadway Boulevard,cafe,39.05287,-94.59048,0.761,forecast,0,0,,,,0.761,19.7,134.9,286.6,28.2,medium,False
 starbucks-ecc4,Starbucks,6304 Brookside Plaza,cafe,39.01358,-94.59087,0.746,forecast,0,0,,,,0.746,15.3,85.1,209.4,38.5,medium,False
-sister-anne-s-10ae,Sister Anne's,901 East 31st Street,cafe,39.07048,-94.5738,0.742,forecast,0,0,,,,0.742,15.5,82.8,186.9,32.5,medium,False
-anchor-island-coffee-1fe5,Anchor Island Coffee,4101 Troost Avenue,cafe,39.0524,-94.57212,0.739,forecast,0,0,,,,0.739,15.4,81.7,201.7,39.5,medium,False
+sister-anne-s-10ae,Sister Anne's,901 East 31st Street,cafe,39.07048,-94.5738,0.745,forecast,0,0,,,,0.745,14.0,73.1,170.7,29.7,medium,False
 spark-kansas-city-bc39,Spark Kansas City,1475 Walnut Street,coworking,39.09652,-94.58202,0.737,forecast,0,0,,,,0.737,31.3,151.9,306.1,94.0,low,False
 java-garage-llc-9128,Java Garage LLC,1323 West 13th Street,cafe,39.09956,-94.60104,0.723,forecast,0,0,,,,0.723,13.5,69.9,172.9,21.2,low,False
 blip-coffee-roasters-d324,Blip Coffee Roasters,1301 Woodswether Road,cafe,39.1079,-94.59974,0.721,forecast,0,0,,,,0.721,12.8,76.4,186.2,18.5,medium,False
