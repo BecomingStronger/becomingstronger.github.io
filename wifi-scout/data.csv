@@ -29,7 +29,9 @@ starbucks-ecc4,Starbucks,6304 Brookside Plaza,cafe,39.01358,-94.59087,0.746,fore
 sister-anne-s-10ae,Sister Anne's,901 East 31st Street,cafe,39.07048,-94.5738,0.745,forecast,0,0,,,,0.745,14.0,73.1,170.7,29.7,medium,False
 spark-kansas-city-bc39,Spark Kansas City,1475 Walnut Street,coworking,39.09652,-94.58202,0.737,forecast,0,0,,,,0.737,31.3,151.9,306.1,94.0,low,False
 java-garage-llc-9128,Java Garage LLC,1323 West 13th Street,cafe,39.09956,-94.60104,0.736,forecast,0,0,,,,0.736,13.5,74.4,178.2,21.3,medium,False
+front-range-coffee-53ab,Front Range Coffee,2718 Shawnee Mission Parkway,cafe,39.03356,-94.61727,0.736,forecast,0,0,,,,0.736,12.8,74.3,183.6,25.3,medium,False
 pt-s-coffee-08a6,PT's Coffee,310 Southwest Boulevard,cafe,39.0885,-94.58809,0.733,forecast,0,0,,,,0.733,13.1,67.8,158.0,21.7,medium,False
+oddly-correct-e5f9,Oddly Correct,4141 Troost Avenue,cafe,39.05084,-94.57209,0.729,forecast,0,0,,,,0.729,12.9,72.0,173.5,35.6,medium,False
 the-stables-kck-8f09,The Stables KCK,1303 Central Avenue,coworking,39.10375,-94.64389,0.711,forecast,0,0,,,,0.711,12.6,97.9,231.2,60.2,low,False
 waterbird-coffee-company-429a,Waterbird Coffee Company,1200 McGee Street,cafe,39.09973,-94.5799,0.706,forecast,0,0,,,,0.706,10.8,68.7,168.1,24.6,medium,False
 starbucks-4eb1,Starbucks,2450 Grand,cafe,39.08254,-94.58228,0.701,forecast,0,0,,,,0.701,20.6,148.6,299.2,46.5,medium,False
@@ -52,7 +54,6 @@ mildreds-136e,Mildreds,908 Baltimore Ave Ste 103,cafe,39.10325,-94.58431,0.684,f
 starbucks-7e09,Starbucks,1930 Diamond Parkway,cafe,39.14505,-94.55809,0.681,forecast,0,0,,,,0.681,20.3,142.0,292.7,18.9,low,False
 1888-coffee-house-d606,1888 Coffee House,3504 Gillham Road,cafe,39.06325,-94.58138,0.681,forecast,0,0,,,,0.681,17.2,110.4,253.2,37.0,medium,False
 pitchside-coffee-23e4,Pitchside Coffee,1819 Grand Boulevard,cafe,39.09096,-94.58108,0.679,forecast,0,0,,,,0.679,17.8,108.4,250.8,36.1,low,False
-oddly-correct-e5f9,Oddly Correct,4141 Troost Avenue,cafe,39.05084,-94.57209,0.679,forecast,0,0,,,,0.679,15.1,76.1,182.8,37.7,low,False
 broadway-roasting-company-6079,Broadway Roasting Company,4012 Washington St,cafe,39.05454,-94.59156,0.678,forecast,0,0,,,,0.678,17.5,114.4,264.4,25.8,low,False
 caf-coraz-n-9019,Café Corazón,1721 Westport Rd,cafe,39.05001,-94.60639,0.677,forecast,0,0,,,,0.677,17.0,88.3,203.4,42.9,low,False
 starbucks-9dc8,Starbucks,4200 Shawnee Mission Parkway,cafe,39.02931,-94.63387,0.675,forecast,0,0,,,,0.675,14.7,95.2,252.0,37.1,medium,False
@@ -68,7 +69,6 @@ the-lobby-market-8c5f,The Lobby Market,1228 Baltimore Ave,cafe,39.09881,-94.5847
 goat-hill-coffee-soda-768a,Goat Hill Coffee & Soda,811 West 17th Street,cafe,39.09294,-94.59361,0.664,forecast,0,0,,,,0.664,15.8,80.0,190.7,26.3,low,False
 filling-station-80e1,Filling Station,1010 Westport Rd,cafe,39.05072,-94.59805,0.664,forecast,0,0,,,,0.664,14.2,63.6,167.4,36.3,medium,False
 hitides-coffee-22e9,HITIDES Coffee,519 East 18th Street,cafe,39.09144,-94.57689,0.663,forecast,0,0,,,,0.663,14.6,72.6,185.8,30.6,medium,False
-front-range-coffee-53ab,Front Range Coffee,2718 Shawnee Mission Parkway,cafe,39.03356,-94.61727,0.663,forecast,0,0,,,,0.663,14.4,85.5,222.4,26.0,low,False
 scooter-s-coffee-1c43,Scooter's Coffee,2600 Burlington Street,cafe,39.14782,-94.58071,0.662,forecast,0,0,,,,0.662,15.4,82.2,211.2,17.7,medium,False
 starbucks-9cf9,Starbucks,1701 West 39th Street,cafe,39.05709,-94.60521,0.661,forecast,0,0,,,,0.661,13.6,74.5,189.1,38.2,medium,False
 two-sugars-coffee-e202,Two Sugars Coffee,1412 Westport Rd,cafe,39.05024,-94.60384,0.658,forecast,0,0,,,,0.658,12.4,75.6,192.9,35.3,low,False
