@@ -13,16 +13,17 @@ industrious-1225,Industrious,420 Nichols Rd  Fl 2,coworking,39.0415,-94.59234,0.
 regus-ca05,Regus,,coworking,39.10351,-94.58449,0.808,forecast,0,0,,,,0.808,28.8,162.7,319.8,101.8,medium,False
 messenger-coffee-co-ibis-bakery-5d71,Messenger Coffee Co. + Ibis Bakery,1624 Grand Boulevard,cafe,39.09349,-94.58151,0.803,forecast,0,0,,,,0.803,23.9,153.4,303.8,47.9,high,False
 sway-coffee-roasters-16fc,Sway Coffee Roasters,2700 W 43rd Ave,cafe,39.05046,-94.61675,0.798,forecast,0,0,,,,0.798,21.6,151.0,304.3,66.3,medium,False
+starbucks-9dc8,Starbucks,4200 Shawnee Mission Parkway,cafe,39.02931,-94.63387,0.795,forecast,0,0,,,,0.795,20.2,169.1,340.4,74.6,medium,False
 anchor-island-coffee-1fe5,Anchor Island Coffee,4101 Troost Avenue,cafe,39.0524,-94.57212,0.793,forecast,0,0,,,,0.793,21.2,136.5,287.6,71.0,high,False
 kansas-city-kansas-public-library-south--6225,"Kansas City, Kansas Public Library - South Branch Library",3104 Strong Avenue,library,39.07581,-94.66491,0.788,forecast,0,0,,,,0.788,13.4,86.7,269.9,75.1,medium,False
 thou-mayest-df64,Thou Mayest,412 Delaware St,cafe,39.1084,-94.58445,0.787,forecast,0,0,,,,0.787,19.3,139.4,282.1,75.6,high,False
 the-roasterie-1a2c,The Roasterie,1204 W 27th St,cafe,39.07912,-94.59849,0.783,forecast,0,0,,,,0.783,20.0,147.9,306.1,52.7,high,False
+messenger-coffee-b4f6,Messenger Coffee,4771 Jefferson St,cafe,39.041,-94.59473,0.781,forecast,0,0,,,,0.781,18.6,114.4,268.0,36.7,medium,False
 three-bees-pottery-coffee-shop-a16c,Three Bees Pottery & Coffee Shop,925 Southwest Boulevard,cafe,39.06157,-94.62029,0.776,forecast,0,0,,,,0.776,18.0,78.8,182.6,33.8,medium,False
 spaces-walnut-street-be2a,Spaces Walnut Street,1828 Walnut Street,coworking,39.09055,-94.58276,0.775,forecast,0,0,,,,0.775,21.9,140.1,282.7,60.5,medium,False
 filling-station-coffee-20b3,Filling Station Coffee,2980 McGee Trafficway,cafe,39.07268,-94.5783,0.768,forecast,0,0,,,,0.768,20.0,133.7,277.1,24.9,medium,False
 mildred-s-43f0,Mildred's,1901 Wyandotte Street,cafe,39.09082,-94.58585,0.768,forecast,0,0,,,,0.768,19.8,121.5,264.7,28.5,high,False
 hi-hat-coffee-b5ac,Hi Hat Coffee,5012 State Line Rd,cafe,39.03711,-94.60762,0.768,forecast,0,0,,,,0.768,17.2,70.9,174.9,28.3,high,False
-broadway-cafe-97d7,Broadway Cafe,4106 Broadway Boulevard,cafe,39.05287,-94.59048,0.761,forecast,0,0,,,,0.761,19.7,134.9,286.6,28.2,medium,False
 opera-house-coffee-food-emporium-2f11,Opera House Coffee & Food Emporium,500 Walnut St,cafe,39.10841,-94.5818,0.753,forecast,0,0,,,,0.753,14.0,79.5,197.3,40.7,high,False
 blip-coffee-roasters-d324,Blip Coffee Roasters,1301 Woodswether Road,cafe,39.1079,-94.59974,0.75,forecast,0,0,,,,0.75,16.0,114.9,261.4,19.0,high,False
 starbucks-ecc4,Starbucks,6304 Brookside Plaza,cafe,39.01358,-94.59087,0.746,forecast,0,0,,,,0.746,15.3,85.1,209.4,38.5,medium,False
@@ -49,14 +50,12 @@ design-co-op-e747,Design Co-op,210 West 19th Terrace,coworking,39.09047,-94.5866
 starbucks-ffdb,Starbucks,1571 Main Street,cafe,39.09465,-94.58329,0.687,forecast,0,0,,,,0.687,18.8,139.4,301.3,31.2,medium,False
 ph-coffee-8745,PH Coffee,2200 Lexington Avenue,cafe,39.11118,-94.55546,0.687,forecast,0,0,,,,0.687,18.1,99.6,239.1,38.9,medium,False
 thou-mayest-nelson-atkins-c677,Thou Mayest - Nelson Atkins,4525 Oak St,cafe,39.04559,-94.5802,0.686,forecast,0,0,,,,0.686,18.1,159.3,324.5,86.9,medium,False
-messenger-coffee-b4f6,Messenger Coffee,4771 Jefferson St,cafe,39.041,-94.59473,0.686,forecast,0,0,,,,0.686,17.7,91.6,228.3,31.8,medium,False
 mildreds-136e,Mildreds,908 Baltimore Ave Ste 103,cafe,39.10325,-94.58431,0.684,forecast,0,0,,,,0.684,16.8,111.0,270.9,41.6,medium,False
 starbucks-7e09,Starbucks,1930 Diamond Parkway,cafe,39.14505,-94.55809,0.681,forecast,0,0,,,,0.681,20.3,142.0,292.7,18.9,low,False
 1888-coffee-house-d606,1888 Coffee House,3504 Gillham Road,cafe,39.06325,-94.58138,0.681,forecast,0,0,,,,0.681,17.2,110.4,253.2,37.0,medium,False
 pitchside-coffee-23e4,Pitchside Coffee,1819 Grand Boulevard,cafe,39.09096,-94.58108,0.679,forecast,0,0,,,,0.679,17.8,108.4,250.8,36.1,low,False
 broadway-roasting-company-6079,Broadway Roasting Company,4012 Washington St,cafe,39.05454,-94.59156,0.678,forecast,0,0,,,,0.678,17.5,114.4,264.4,25.8,low,False
 caf-coraz-n-9019,Café Corazón,1721 Westport Rd,cafe,39.05001,-94.60639,0.677,forecast,0,0,,,,0.677,17.0,88.3,203.4,42.9,low,False
-starbucks-9dc8,Starbucks,4200 Shawnee Mission Parkway,cafe,39.02931,-94.63387,0.675,forecast,0,0,,,,0.675,14.7,95.2,252.0,37.1,medium,False
 spokes-6b45,Spokes,2160 West 39th Avenue,cafe,39.05751,-94.6114,0.674,forecast,0,0,,,,0.674,18.2,136.5,280.9,18.8,low,False
 starbucks-2da0,Starbucks,4101 Main Street,cafe,39.05125,-94.58599,0.674,forecast,0,0,,,,0.674,15.5,91.1,244.4,30.3,medium,False
 tian-tea-house-0d00,Tian Tea House,911 East 5th Street,cafe,39.11018,-94.57304,0.671,forecast,0,0,,,,0.671,14.7,78.1,195.7,46.9,low,False
@@ -396,4 +395,5 @@ the-spot-1fd3,The Spot,2010 Vine Street,cafe,39.08775,-94.56373,0.028,forecast,0
 wework-fa2e,WeWork,1828 Walnut St,coworking,39.09069,-94.58276,0.016,forecast,0,0,,,,0.016,26.6,139.6,285.1,55.5,low,True
 plexpod-westport-commons-2cc9,Plexpod Westport Commons,300 East 39th Street,coworking,39.0568,-94.58246,0.016,forecast,0,0,,,,0.016,19.7,143.0,296.7,57.8,low,True
 monarch-coffee-b562,Monarch Coffee,3550 Broadway Blvd,cafe,39.06251,-94.59079,0.015,forecast,0,0,,,,0.015,13.2,65.9,165.7,22.7,medium,True
+broadway-cafe-97d7,Broadway Cafe,4106 Broadway Boulevard,cafe,39.05287,-94.59048,0.0,measured,1,0,24.3,49.4,2026-12,0.761,19.7,134.9,286.6,28.2,medium,False
 caf-coraz-n-553b,Café Corazón,110 Southwest Boulevard,cafe,39.0904,-94.58524,0.0,measured,1,0,5.4,50.9,2026-12,0.66,14.1,77.9,195.6,25.5,low,False
