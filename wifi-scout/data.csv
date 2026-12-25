@@ -1,5 +1,5 @@
 id,name,address,kind,lat,lon,rank_p_good,basis,measured_runs,crowd_runs,measured_down_median,measured_up_median,last_run_month,forecast_p_good,forecast_down_p10,forecast_down_p50,forecast_down_p90,forecast_up_p50,forecast_confidence,closed
-kansas-city-public-library-plaza-branch-8d1f,Kansas City Public Library: Plaza Branch,4801 Main Street,library,39.03947,-94.58636,0.969,measured,1,0,89.9,122.2,2026-12,0.913,38.2,167.5,355.2,118.5,high,False
+kansas-city-public-library-plaza-branch-8d1f,Kansas City Public Library: Plaza Branch,4801 Main Street,library,39.03947,-94.58636,0.969,measured,2,0,93.6,125.2,2026-12,0.913,38.2,167.5,355.2,118.5,high,False
 kansas-city-public-library-central-libra-108d,Kansas City Public Library Central Library,14 West 10th Street,library,39.10269,-94.58389,0.966,measured,1,0,116.2,161.2,2026-12,0.881,34.2,149.8,347.3,108.2,high,False
 cedar-roe-library-d5f0,Cedar Roe Library,5120 Cedar St,library,39.03564,-94.6423,0.904,forecast,0,0,,,,0.904,34.8,134.4,337.0,97.8,high,False
 i-h-ruiz-branch-kansas-city-public-libra-beee,I H Ruiz Branch Kansas City Public Library,2017 W Pennway St,library,39.08895,-94.5944,0.89,forecast,0,0,,,,0.89,35.1,137.2,319.0,98.5,high,False
@@ -9,6 +9,7 @@ north-kansas-city-public-library-fcba,North Kansas City Public Library,2251 Howe
 southeast-branch-kansas-city-public-libr-cd50,Southeast Branch Kansas City Public Library,6242 Swope Pkwy,library,39.01235,-94.54282,0.877,forecast,0,0,,,,0.877,33.3,135.0,322.3,97.4,high,False
 kansas-city-public-library-westport-bran-7ed6,Kansas City Public Library - Westport Branch,118 Westport Road,library,39.05463,-94.58833,0.861,forecast,0,0,,,,0.861,29.3,110.0,297.7,81.8,high,False
 crows-coffee-08a7,Crows Coffee,304 East 51st Street,cafe,39.03495,-94.58372,0.857,measured,1,0,445.4,282.3,2026-12,0.475,4.7,49.7,135.9,10.7,low,False
+minsky-s-pizza-city-market-f418,Minsky's Pizza City Market,"427 MAIN ST, KANSAS CITY, MO, 64105",other,39.1088,-94.58295,0.852,measured,1,0,50.1,62.9,2026-12,0.286,2.8,37.5,137.8,10.0,low,False
 industrious-1225,Industrious,420 Nichols Rd  Fl 2,coworking,39.0415,-94.59234,0.808,forecast,0,0,,,,0.808,31.2,157.2,305.4,96.3,medium,False
 regus-ca05,Regus,,coworking,39.10351,-94.58449,0.808,forecast,0,0,,,,0.808,28.8,162.7,319.8,101.8,medium,False
 messenger-coffee-co-ibis-bakery-5d71,Messenger Coffee Co. + Ibis Bakery,1624 Grand Boulevard,cafe,39.09349,-94.58151,0.803,forecast,0,0,,,,0.803,23.9,153.4,303.8,47.9,high,False
@@ -61,7 +62,6 @@ starbucks-2da0,Starbucks,4101 Main Street,cafe,39.05125,-94.58599,0.674,forecast
 tian-tea-house-0d00,Tian Tea House,911 East 5th Street,cafe,39.11018,-94.57304,0.671,forecast,0,0,,,,0.671,14.7,78.1,195.7,46.9,low,False
 revocup-coffee-roasters-5614,Revocup Coffee Roasters,301 East 9th Street,cafe,39.1033,-94.57936,0.67,forecast,0,0,,,,0.67,15.2,77.1,181.0,28.4,medium,False
 equal-minded-caf-6b14,Equal Minded Café,4327 Troost Avenue,cafe,39.04783,-94.57237,0.67,forecast,0,0,,,,0.67,15.1,78.6,194.8,31.9,medium,False
-chez-elle-42fd,Chez Elle,1713 Summit Street,cafe,39.09258,-94.59304,0.67,forecast,0,0,,,,0.67,14.7,78.8,204.3,24.1,medium,False
 kansas-city-kansas-public-library-b593,"Kansas City, Kansas Public Library",625 Minnesota Avenue,library,39.11508,-94.62514,0.67,forecast,0,0,,,,0.67,6.7,104.3,296.5,44.3,low,False
 mildreds-coffeehouse-6d22,Mildreds Coffeehouse,920 Main St,cafe,39.10302,-94.58326,0.669,forecast,0,0,,,,0.669,20.8,125.1,280.3,50.9,medium,False
 the-lobby-market-8c5f,The Lobby Market,1228 Baltimore Ave,cafe,39.09881,-94.58477,0.666,forecast,0,0,,,,0.666,23.1,138.5,281.9,66.8,low,False
@@ -83,6 +83,7 @@ soli-deo-coffee-bakery-8bbc,Soli Deo - Coffee + Bakery,3934 Main Street,cafe,39.
 splitlog-coffee-co-4534,Splitlog Coffee Co.,548 Central Avenue,cafe,39.10288,-94.62411,0.65,forecast,0,0,,,,0.65,13.3,70.0,179.4,31.4,low,False
 bizz-and-weezy-confections-cd0b,Bizz and Weezy Confections,1800 Baltimore Ave,cafe,39.09177,-94.58491,0.65,forecast,0,0,,,,0.65,13.1,75.2,179.8,27.1,low,False
 scooter-s-coffeehouse-3a30,Scooter's Coffeehouse,446 W 47th St,cafe,39.04248,-94.59306,0.649,forecast,0,0,,,,0.649,20.7,144.7,312.8,50.2,low,False
+chez-elle-42fd,Chez Elle,1713 Summit Street,cafe,39.09258,-94.59304,0.648,forecast,0,0,,,,0.648,12.0,58.5,144.0,21.8,medium,False
 plexpod-crossroads-ffcc,PlexPod Crossroads,1712 Main Street,coworking,39.09293,-94.58376,0.648,forecast,0,0,,,,0.648,8.1,79.5,192.9,33.8,medium,False
 wrap-it-up-6e75,Wrap It Up,,cafe,39.10376,-94.58456,0.646,forecast,0,0,,,,0.646,19.1,107.9,246.9,45.5,low,False
 chingu-coffee-6821,Chingu Coffee,1201 West 47th Street,cafe,39.04253,-94.60099,0.646,forecast,0,0,,,,0.646,13.0,65.7,174.0,24.3,low,False
@@ -293,7 +294,6 @@ rodeway-inn-960c,Rodeway Inn,1409 Admiral Blvd,hotel,39.10469,-94.56451,0.361,fo
 harry-s-bar-tables-23c6,Harry's Bar & Tables,"501 WESTPORT RD, KANSAS CITY, MO, 64111",other,39.05278,-94.59149,0.351,forecast,0,0,,,,0.351,7.8,48.2,178.2,17.7,low,False
 arrowhead-inn-3fda,Arrowhead Inn,6006 East 31st Street,hotel,39.06909,-94.51344,0.34,forecast,0,0,,,,0.34,4.6,24.2,119.5,11.4,low,False
 ascend-hotel-collection-f275,Ascend Hotel Collection,777 NW Argosy Pkwy,hotel,39.16105,-94.62064,0.297,forecast,0,0,,,,0.297,1.8,21.9,164.3,9.8,low,False
-minsky-s-pizza-city-market-f418,Minsky's Pizza City Market,"427 MAIN ST, KANSAS CITY, MO, 64105",other,39.1088,-94.58295,0.286,forecast,0,0,,,,0.286,2.8,37.5,137.8,10.0,low,False
 the-truitt-2380,The Truitt,4320 Oak St,hotel,39.04814,-94.58214,0.255,forecast,0,0,,,,0.255,1.5,19.0,101.9,8.3,low,False
 jannes-library-learning-center-2649,Jannes Library & Learning Center,4538 Warwick Boulevard,library,39.04476,-94.58405,0.241,forecast,0,0,,,,0.241,1.3,31.9,171.8,5.5,low,False
 river-market-roasting-company-b3e0,River Market Roasting Company,500 Walnut St,cafe,39.10826,-94.58194,0.179,forecast,0,0,,,,0.179,15.3,74.5,201.2,38.1,low,False
