@@ -2,7 +2,7 @@
 """Monte Carlo for the Kansas City ITN cause prioritization.
 
 Reproduces every rank, rank interval, and P(top 3) published on
-https://becomingstronger.github.io/kc-cause-prioritization.html
+https://becomingstronger.io/kc-cause-prioritization.html
 (stdlib only; deterministic with the fixed seed).
 
 METHOD

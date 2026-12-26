@@ -1,4 +1,9 @@
-# becomingstronger.github.io
+# becomingstronger.io
+
+Source of https://becomingstronger.io, served by GitHub Pages. The `CNAME` file
+sets the domain. DNS is on Cloudflare: `@` and `www` are DNS-only CNAME records
+to `becomingstronger.github.io`. Old github.io links redirect to the new domain.
+
 ## Editing the site
 
 `python3 tools/edit.py` starts a local click-to-edit server at
