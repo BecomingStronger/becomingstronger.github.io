@@ -1,7 +1,8 @@
 id,name,address,kind,lat,lon,rank_p_good,basis,measured_runs,crowd_runs,measured_down_median,measured_up_median,last_run_month,forecast_p_good,forecast_down_p10,forecast_down_p50,forecast_down_p90,forecast_up_p50,forecast_confidence,closed
 kansas-city-public-library-plaza-branch-8d1f,Kansas City Public Library: Plaza Branch,4801 Main Street,library,39.03947,-94.58636,0.969,measured,2,0,93.6,125.2,2026-12,0.913,38.2,167.5,355.2,118.5,high,False
-kansas-city-public-library-central-libra-108d,Kansas City Public Library Central Library,14 West 10th Street,library,39.10269,-94.58389,0.966,measured,1,0,116.2,161.2,2026-12,0.881,34.2,149.8,347.3,108.2,high,False
+kansas-city-public-library-central-libra-108d,Kansas City Public Library Central Library,14 West 10th Street,library,39.10269,-94.58389,0.966,measured,2,0,107.3,210.4,2026-12,0.881,34.2,149.8,347.3,108.2,high,False
 cedar-roe-library-d5f0,Cedar Roe Library,5120 Cedar St,library,39.03564,-94.6423,0.904,forecast,0,0,,,,0.904,34.8,134.4,337.0,97.8,high,False
+harry-s-bar-tables-23c6,Harry's Bar & Tables,"501 WESTPORT RD, KANSAS CITY, MO, 64111",other,39.05278,-94.59149,0.904,measured,1,0,91.3,26.0,2026-12,0.351,7.8,48.2,178.2,17.7,low,False
 i-h-ruiz-branch-kansas-city-public-libra-beee,I H Ruiz Branch Kansas City Public Library,2017 W Pennway St,library,39.08895,-94.5944,0.89,forecast,0,0,,,,0.89,35.1,137.2,319.0,98.5,high,False
 kansas-city-public-library-lucile-h-bluf-0e6a,Kansas City Public Library: Lucile H. Bluford Branch,3050 Prospect Avenue,library,39.07021,-94.55321,0.885,forecast,0,0,,,,0.885,30.6,126.2,315.3,92.9,high,False
 kansas-city-public-library-north-east-br-ddb6,Kansas City Public Library: North-East Branch,6000 Wilson Avenue,library,39.10651,-94.51134,0.881,forecast,0,0,,,,0.881,34.7,150.5,350.2,107.4,high,False
@@ -15,6 +16,7 @@ regus-ca05,Regus,,coworking,39.10351,-94.58449,0.808,forecast,0,0,,,,0.808,28.8,
 messenger-coffee-co-ibis-bakery-5d71,Messenger Coffee Co. + Ibis Bakery,1624 Grand Boulevard,cafe,39.09349,-94.58151,0.803,forecast,0,0,,,,0.803,23.9,153.4,303.8,47.9,high,False
 sway-coffee-roasters-16fc,Sway Coffee Roasters,2700 W 43rd Ave,cafe,39.05046,-94.61675,0.798,forecast,0,0,,,,0.798,21.6,151.0,304.3,66.3,medium,False
 starbucks-9dc8,Starbucks,4200 Shawnee Mission Parkway,cafe,39.02931,-94.63387,0.795,forecast,0,0,,,,0.795,20.2,169.1,340.4,74.6,medium,False
+starbucks-2da0,Starbucks,4101 Main Street,cafe,39.05125,-94.58599,0.793,forecast,0,0,,,,0.793,21.3,165.5,323.9,48.6,medium,False
 anchor-island-coffee-1fe5,Anchor Island Coffee,4101 Troost Avenue,cafe,39.0524,-94.57212,0.793,forecast,0,0,,,,0.793,21.2,136.5,287.6,71.0,high,False
 kansas-city-kansas-public-library-south--6225,"Kansas City, Kansas Public Library - South Branch Library",3104 Strong Avenue,library,39.07581,-94.66491,0.788,forecast,0,0,,,,0.788,13.4,86.7,269.9,75.1,medium,False
 thou-mayest-df64,Thou Mayest,412 Delaware St,cafe,39.1084,-94.58445,0.787,forecast,0,0,,,,0.787,19.3,139.4,282.1,75.6,high,False
@@ -34,6 +36,7 @@ java-garage-llc-9128,Java Garage LLC,1323 West 13th Street,cafe,39.09956,-94.601
 front-range-coffee-53ab,Front Range Coffee,2718 Shawnee Mission Parkway,cafe,39.03356,-94.61727,0.736,forecast,0,0,,,,0.736,12.8,74.3,183.6,25.3,medium,False
 pt-s-coffee-08a6,PT's Coffee,310 Southwest Boulevard,cafe,39.0885,-94.58809,0.733,forecast,0,0,,,,0.733,13.1,67.8,158.0,21.7,medium,False
 oddly-correct-e5f9,Oddly Correct,4141 Troost Avenue,cafe,39.05084,-94.57209,0.729,forecast,0,0,,,,0.729,12.9,72.0,173.5,35.6,medium,False
+core-coffee-eatery-3f2c,Core Coffee & Eatery,546 Olive Street,cafe,39.1069,-94.55384,0.717,forecast,0,0,,,,0.717,12.8,72.9,167.8,22.0,medium,False
 the-stables-kck-8f09,The Stables KCK,1303 Central Avenue,coworking,39.10375,-94.64389,0.711,forecast,0,0,,,,0.711,12.6,97.9,231.2,60.2,low,False
 waterbird-coffee-company-429a,Waterbird Coffee Company,1200 McGee Street,cafe,39.09973,-94.5799,0.706,forecast,0,0,,,,0.706,10.8,68.7,168.1,24.6,medium,False
 starbucks-4eb1,Starbucks,2450 Grand,cafe,39.08254,-94.58228,0.701,forecast,0,0,,,,0.701,20.6,148.6,299.2,46.5,medium,False
@@ -58,7 +61,6 @@ pitchside-coffee-23e4,Pitchside Coffee,1819 Grand Boulevard,cafe,39.09096,-94.58
 broadway-roasting-company-6079,Broadway Roasting Company,4012 Washington St,cafe,39.05454,-94.59156,0.678,forecast,0,0,,,,0.678,17.5,114.4,264.4,25.8,low,False
 caf-coraz-n-9019,Café Corazón,1721 Westport Rd,cafe,39.05001,-94.60639,0.677,forecast,0,0,,,,0.677,17.0,88.3,203.4,42.9,low,False
 spokes-6b45,Spokes,2160 West 39th Avenue,cafe,39.05751,-94.6114,0.674,forecast,0,0,,,,0.674,18.2,136.5,280.9,18.8,low,False
-starbucks-2da0,Starbucks,4101 Main Street,cafe,39.05125,-94.58599,0.674,forecast,0,0,,,,0.674,15.5,91.1,244.4,30.3,medium,False
 tian-tea-house-0d00,Tian Tea House,911 East 5th Street,cafe,39.11018,-94.57304,0.671,forecast,0,0,,,,0.671,14.7,78.1,195.7,46.9,low,False
 revocup-coffee-roasters-5614,Revocup Coffee Roasters,301 East 9th Street,cafe,39.1033,-94.57936,0.67,forecast,0,0,,,,0.67,15.2,77.1,181.0,28.4,medium,False
 equal-minded-caf-6b14,Equal Minded Café,4327 Troost Avenue,cafe,39.04783,-94.57237,0.67,forecast,0,0,,,,0.67,15.1,78.6,194.8,31.9,medium,False
@@ -71,7 +73,6 @@ hitides-coffee-22e9,HITIDES Coffee,519 East 18th Street,cafe,39.09144,-94.57689,
 scooter-s-coffee-1c43,Scooter's Coffee,2600 Burlington Street,cafe,39.14782,-94.58071,0.662,forecast,0,0,,,,0.662,15.4,82.2,211.2,17.7,medium,False
 starbucks-9cf9,Starbucks,1701 West 39th Street,cafe,39.05709,-94.60521,0.661,forecast,0,0,,,,0.661,13.6,74.5,189.1,38.2,medium,False
 two-sugars-coffee-e202,Two Sugars Coffee,1412 Westport Rd,cafe,39.05024,-94.60384,0.658,forecast,0,0,,,,0.658,12.4,75.6,192.9,35.3,low,False
-core-coffee-eatery-3f2c,Core Coffee & Eatery,546 Olive Street,cafe,39.1069,-94.55384,0.657,forecast,0,0,,,,0.657,14.4,78.4,189.4,22.5,low,False
 the-nook-cafe-44f2,The Nook Cafe,14 West 10th Street,cafe,39.10282,-94.5838,0.656,forecast,0,0,,,,0.656,20.8,148.2,311.4,63.4,low,False
 the-roasterie-caf-6767,The Roasterie Café,2401 Gillham Rd,cafe,39.08395,-94.57748,0.655,forecast,0,0,,,,0.655,21.5,131.3,271.9,60.9,low,False
 pt-s-coffee-roasting-company-4ce4,PT's Coffee Roasting Company,1310 Baltimore Avenue,cafe,39.09815,-94.58455,0.655,forecast,0,0,,,,0.655,13.0,73.3,168.4,35.7,low,False
@@ -291,7 +292,6 @@ econo-lodge-ed58,Econo Lodge,2232 Taney St,hotel,39.14705,-94.55794,0.375,foreca
 sky-vu-motel-aaef,Sky Vu Motel,8300 E US Hwy 40,hotel,39.06374,-94.48743,0.367,forecast,0,0,,,,0.367,4.6,24.0,105.7,16.1,low,False
 embassy-suites-by-hilton-kansas-city-pla-265e,Embassy Suites By Hilton Kansas City Plaza,220 W 43rd St,hotel,39.04985,-94.58939,0.362,forecast,0,0,,,,0.362,4.3,23.6,112.8,16.0,low,False
 rodeway-inn-960c,Rodeway Inn,1409 Admiral Blvd,hotel,39.10469,-94.56451,0.361,forecast,0,0,,,,0.361,5.9,24.2,126.2,14.9,medium,False
-harry-s-bar-tables-23c6,Harry's Bar & Tables,"501 WESTPORT RD, KANSAS CITY, MO, 64111",other,39.05278,-94.59149,0.351,forecast,0,0,,,,0.351,7.8,48.2,178.2,17.7,low,False
 arrowhead-inn-3fda,Arrowhead Inn,6006 East 31st Street,hotel,39.06909,-94.51344,0.34,forecast,0,0,,,,0.34,4.6,24.2,119.5,11.4,low,False
 ascend-hotel-collection-f275,Ascend Hotel Collection,777 NW Argosy Pkwy,hotel,39.16105,-94.62064,0.297,forecast,0,0,,,,0.297,1.8,21.9,164.3,9.8,low,False
 the-truitt-2380,The Truitt,4320 Oak St,hotel,39.04814,-94.58214,0.255,forecast,0,0,,,,0.255,1.5,19.0,101.9,8.3,low,False
