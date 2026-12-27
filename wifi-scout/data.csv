@@ -9,7 +9,7 @@ kansas-city-public-library-north-east-br-ddb6,Kansas City Public Library: North-
 north-kansas-city-public-library-fcba,North Kansas City Public Library,2251 Howell Street,library,39.14483,-94.57225,0.881,forecast,0,0,,,,0.881,34.6,146.4,340.2,106.5,high,False
 southeast-branch-kansas-city-public-libr-cd50,Southeast Branch Kansas City Public Library,6242 Swope Pkwy,library,39.01235,-94.54282,0.877,forecast,0,0,,,,0.877,33.3,135.0,322.3,97.4,high,False
 kansas-city-public-library-westport-bran-7ed6,Kansas City Public Library - Westport Branch,118 Westport Road,library,39.05463,-94.58833,0.861,forecast,0,0,,,,0.861,29.3,110.0,297.7,81.8,high,False
-crows-coffee-08a7,Crows Coffee,304 East 51st Street,cafe,39.03495,-94.58372,0.857,measured,2,1,526.0,312.9,2026-12,0.475,4.7,49.7,135.9,10.7,low,False
+crows-coffee-08a7,Crows Coffee,304 East 51st Street,cafe,39.03495,-94.58372,0.857,measured,1,0,445.4,282.3,2026-12,0.475,4.7,49.7,135.9,10.7,low,False
 minsky-s-pizza-city-market-f418,Minsky's Pizza City Market,"427 MAIN ST, KANSAS CITY, MO, 64105",other,39.1088,-94.58295,0.852,measured,1,0,50.1,62.9,2026-12,0.286,2.8,37.5,137.8,10.0,low,False
 industrious-1225,Industrious,420 Nichols Rd  Fl 2,coworking,39.0415,-94.59234,0.808,forecast,0,0,,,,0.808,31.2,157.2,305.4,96.3,medium,False
 regus-ca05,Regus,,coworking,39.10351,-94.58449,0.808,forecast,0,0,,,,0.808,28.8,162.7,319.8,101.8,medium,False
