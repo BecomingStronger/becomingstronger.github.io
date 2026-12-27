@@ -9,7 +9,7 @@ kansas-city-public-library-north-east-br-ddb6,Kansas City Public Library: North-
 north-kansas-city-public-library-fcba,North Kansas City Public Library,2251 Howell Street,library,39.14483,-94.57225,0.881,forecast,0,0,,,,0.881,34.6,146.4,340.2,106.5,high,False
 southeast-branch-kansas-city-public-libr-cd50,Southeast Branch Kansas City Public Library,6242 Swope Pkwy,library,39.01235,-94.54282,0.877,forecast,0,0,,,,0.877,33.3,135.0,322.3,97.4,high,False
 kansas-city-public-library-westport-bran-7ed6,Kansas City Public Library - Westport Branch,118 Westport Road,library,39.05463,-94.58833,0.861,forecast,0,0,,,,0.861,29.3,110.0,297.7,81.8,high,False
-crows-coffee-08a7,Crows Coffee,304 East 51st Street,cafe,39.03495,-94.58372,0.857,measured,1,0,445.4,282.3,2026-12,0.475,4.7,49.7,135.9,10.7,low,False
+crows-coffee-08a7,Crows Coffee,304 East 51st Street,cafe,39.03495,-94.58372,0.857,measured,2,1,526.0,312.9,2026-12,0.475,4.7,49.7,135.9,10.7,low,False
 minsky-s-pizza-city-market-f418,Minsky's Pizza City Market,"427 MAIN ST, KANSAS CITY, MO, 64105",other,39.1088,-94.58295,0.852,measured,1,0,50.1,62.9,2026-12,0.286,2.8,37.5,137.8,10.0,low,False
 industrious-1225,Industrious,420 Nichols Rd  Fl 2,coworking,39.0415,-94.59234,0.808,forecast,0,0,,,,0.808,31.2,157.2,305.4,96.3,medium,False
 regus-ca05,Regus,,coworking,39.10351,-94.58449,0.808,forecast,0,0,,,,0.808,28.8,162.7,319.8,101.8,medium,False
@@ -21,6 +21,7 @@ anchor-island-coffee-1fe5,Anchor Island Coffee,4101 Troost Avenue,cafe,39.0524,-
 kansas-city-kansas-public-library-south--6225,"Kansas City, Kansas Public Library - South Branch Library",3104 Strong Avenue,library,39.07581,-94.66491,0.788,forecast,0,0,,,,0.788,13.4,86.7,269.9,75.1,medium,False
 thou-mayest-df64,Thou Mayest,412 Delaware St,cafe,39.1084,-94.58445,0.787,forecast,0,0,,,,0.787,19.3,139.4,282.1,75.6,high,False
 the-roasterie-1a2c,The Roasterie,1204 W 27th St,cafe,39.07912,-94.59849,0.783,forecast,0,0,,,,0.783,20.0,147.9,306.1,52.7,high,False
+the-roasterie-319a,The Roasterie,2663 Southwest Blvd,cafe,39.07902,-94.59959,0.781,forecast,0,0,,,,0.781,19.9,146.0,306.2,51.4,medium,False
 messenger-coffee-b4f6,Messenger Coffee,4771 Jefferson St,cafe,39.041,-94.59473,0.781,forecast,0,0,,,,0.781,18.6,114.4,268.0,36.7,medium,False
 three-bees-pottery-coffee-shop-a16c,Three Bees Pottery & Coffee Shop,925 Southwest Boulevard,cafe,39.06157,-94.62029,0.776,forecast,0,0,,,,0.776,18.0,78.8,182.6,33.8,medium,False
 spaces-walnut-street-be2a,Spaces Walnut Street,1828 Walnut Street,coworking,39.09055,-94.58276,0.775,forecast,0,0,,,,0.775,21.9,140.1,282.7,60.5,medium,False
@@ -76,7 +77,6 @@ two-sugars-coffee-e202,Two Sugars Coffee,1412 Westport Rd,cafe,39.05024,-94.6038
 the-nook-cafe-44f2,The Nook Cafe,14 West 10th Street,cafe,39.10282,-94.5838,0.656,forecast,0,0,,,,0.656,20.8,148.2,311.4,63.4,low,False
 the-roasterie-caf-6767,The Roasterie Café,2401 Gillham Rd,cafe,39.08395,-94.57748,0.655,forecast,0,0,,,,0.655,21.5,131.3,271.9,60.9,low,False
 pt-s-coffee-roasting-company-4ce4,PT's Coffee Roasting Company,1310 Baltimore Avenue,cafe,39.09815,-94.58455,0.655,forecast,0,0,,,,0.655,13.0,73.3,168.4,35.7,low,False
-the-roasterie-319a,The Roasterie,2663 Southwest Blvd,cafe,39.07902,-94.59959,0.654,forecast,0,0,,,,0.654,12.2,80.9,210.4,29.6,low,False
 starbucks-a097,Starbucks,4950 Roe Blvd,cafe,39.03988,-94.64233,0.653,forecast,0,0,,,,0.653,22.1,166.5,341.6,50.7,low,False
 espresso-ah-la-cart-b456,Espresso Ah La Cart,1000 Walnut St,cafe,39.10205,-94.58256,0.653,forecast,0,0,,,,0.653,20.6,144.5,285.4,69.6,low,False
 westport-coffee-house-0cff,Westport Coffee House,4010 Pennsylvania Ave,cafe,39.05459,-94.593,0.651,forecast,0,0,,,,0.651,12.1,75.4,184.0,29.4,low,False
