@@ -28,6 +28,7 @@ spaces-walnut-street-be2a,Spaces Walnut Street,1828 Walnut Street,coworking,39.0
 filling-station-coffee-20b3,Filling Station Coffee,2980 McGee Trafficway,cafe,39.07268,-94.5783,0.768,forecast,0,0,,,,0.768,20.0,133.7,277.1,24.9,medium,False
 mildred-s-43f0,Mildred's,1901 Wyandotte Street,cafe,39.09082,-94.58585,0.768,forecast,0,0,,,,0.768,19.8,121.5,264.7,28.5,high,False
 hi-hat-coffee-b5ac,Hi Hat Coffee,5012 State Line Rd,cafe,39.03711,-94.60762,0.768,forecast,0,0,,,,0.768,17.2,70.9,174.9,28.3,high,False
+splitlog-coffee-co-4534,Splitlog Coffee Co.,548 Central Avenue,cafe,39.10288,-94.62411,0.757,forecast,0,0,,,,0.757,16.4,103.1,252.6,43.5,medium,False
 opera-house-coffee-food-emporium-2f11,Opera House Coffee & Food Emporium,500 Walnut St,cafe,39.10841,-94.5818,0.753,forecast,0,0,,,,0.753,14.0,79.5,197.3,40.7,high,False
 blip-coffee-roasters-d324,Blip Coffee Roasters,1301 Woodswether Road,cafe,39.1079,-94.59974,0.75,forecast,0,0,,,,0.75,16.0,114.9,261.4,19.0,high,False
 starbucks-ecc4,Starbucks,6304 Brookside Plaza,cafe,39.01358,-94.59087,0.746,forecast,0,0,,,,0.746,15.3,85.1,209.4,38.5,medium,False
@@ -81,7 +82,6 @@ starbucks-a097,Starbucks,4950 Roe Blvd,cafe,39.03988,-94.64233,0.653,forecast,0,
 espresso-ah-la-cart-b456,Espresso Ah La Cart,1000 Walnut St,cafe,39.10205,-94.58256,0.653,forecast,0,0,,,,0.653,20.6,144.5,285.4,69.6,low,False
 westport-coffee-house-0cff,Westport Coffee House,4010 Pennsylvania Ave,cafe,39.05459,-94.593,0.651,forecast,0,0,,,,0.651,12.1,75.4,184.0,29.4,low,False
 soli-deo-coffee-bakery-8bbc,Soli Deo - Coffee + Bakery,3934 Main Street,cafe,39.0556,-94.58635,0.65,forecast,0,0,,,,0.65,13.8,81.3,226.0,23.2,low,False
-splitlog-coffee-co-4534,Splitlog Coffee Co.,548 Central Avenue,cafe,39.10288,-94.62411,0.65,forecast,0,0,,,,0.65,13.3,70.0,179.4,31.4,low,False
 bizz-and-weezy-confections-cd0b,Bizz and Weezy Confections,1800 Baltimore Ave,cafe,39.09177,-94.58491,0.65,forecast,0,0,,,,0.65,13.1,75.2,179.8,27.1,low,False
 scooter-s-coffeehouse-3a30,Scooter's Coffeehouse,446 W 47th St,cafe,39.04248,-94.59306,0.649,forecast,0,0,,,,0.649,20.7,144.7,312.8,50.2,low,False
 chez-elle-42fd,Chez Elle,1713 Summit Street,cafe,39.09258,-94.59304,0.648,forecast,0,0,,,,0.648,12.0,58.5,144.0,21.8,medium,False
