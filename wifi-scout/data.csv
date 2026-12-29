@@ -16,8 +16,8 @@ regus-ca05,Regus,,coworking,39.10351,-94.58449,0.808,forecast,0,0,,,,0.808,28.8,
 messenger-coffee-co-ibis-bakery-5d71,Messenger Coffee Co. + Ibis Bakery,1624 Grand Boulevard,cafe,39.09349,-94.58151,0.803,forecast,0,0,,,,0.803,23.9,153.4,303.8,47.9,high,False
 sway-coffee-roasters-16fc,Sway Coffee Roasters,2700 W 43rd Ave,cafe,39.05046,-94.61675,0.798,forecast,0,0,,,,0.798,21.6,151.0,304.3,66.3,medium,False
 starbucks-9dc8,Starbucks,4200 Shawnee Mission Parkway,cafe,39.02931,-94.63387,0.795,forecast,0,0,,,,0.795,20.2,169.1,340.4,74.6,medium,False
-starbucks-2da0,Starbucks,4101 Main Street,cafe,39.05125,-94.58599,0.793,forecast,0,0,,,,0.793,21.3,165.5,323.9,48.6,medium,False
 anchor-island-coffee-1fe5,Anchor Island Coffee,4101 Troost Avenue,cafe,39.0524,-94.57212,0.793,forecast,0,0,,,,0.793,21.2,136.5,287.6,71.0,high,False
+starbucks-2da0,Starbucks,4101 Main Street,cafe,39.05125,-94.58599,0.792,forecast,0,0,,,,0.792,21.2,165.5,323.9,47.8,medium,False
 kansas-city-kansas-public-library-south--6225,"Kansas City, Kansas Public Library - South Branch Library",3104 Strong Avenue,library,39.07581,-94.66491,0.788,forecast,0,0,,,,0.788,13.4,86.7,269.9,75.1,medium,False
 thou-mayest-df64,Thou Mayest,412 Delaware St,cafe,39.1084,-94.58445,0.787,forecast,0,0,,,,0.787,19.3,139.4,282.1,75.6,high,False
 the-roasterie-1a2c,The Roasterie,1204 W 27th St,cafe,39.07912,-94.59849,0.783,forecast,0,0,,,,0.783,20.0,147.9,306.1,52.7,high,False
@@ -43,9 +43,10 @@ the-stables-kck-8f09,The Stables KCK,1303 Central Avenue,coworking,39.10375,-94.
 waterbird-coffee-company-429a,Waterbird Coffee Company,1200 McGee Street,cafe,39.09973,-94.5799,0.706,forecast,0,0,,,,0.706,10.8,68.7,168.1,24.6,medium,False
 starbucks-4eb1,Starbucks,2450 Grand,cafe,39.08254,-94.58228,0.701,forecast,0,0,,,,0.701,20.6,148.6,299.2,46.5,medium,False
 seasons-cafe-a99d,Seasons Cafe,2790 Clay Edwards Dr,cafe,39.14886,-94.55095,0.699,forecast,0,0,,,,0.699,21.2,129.4,256.7,23.5,low,False
+black-coffee-shop-479f,Black Coffee Shop,,cafe,39.0922,-94.56159,0.699,forecast,0,0,,,,0.699,20.1,141.3,293.7,22.8,medium,False
 made-in-kc-9170,Made in KC,1114 Baltimore Ave,cafe,39.10031,-94.58446,0.698,forecast,0,0,,,,0.698,18.8,129.6,264.0,53.2,low,False
 parisi-caf-b329,Parisi Café,30 W Pershing Rd #100,cafe,39.08497,-94.58553,0.697,forecast,0,0,,,,0.697,21.1,132.0,280.2,22.6,low,False
-starbucks-3b74,Starbucks,1301 Main St,cafe,39.09846,-94.58302,0.692,forecast,0,0,,,,0.692,19.0,133.0,297.9,55.7,medium,False
+starbucks-3b74,Starbucks,1301 Main St,cafe,39.09846,-94.58302,0.692,forecast,0,0,,,,0.692,19.0,133.0,297.9,55.6,medium,False
 take-care-by-oleo-5099,Take Care by OLEO,419 East 18th Street,cafe,39.09143,-94.57804,0.692,forecast,0,0,,,,0.692,18.4,90.8,221.2,32.4,medium,False
 cafe-c-ph-de0d,Cafe Cà Phê,916 East 5th Street,cafe,39.11049,-94.57248,0.692,forecast,0,0,,,,0.692,17.4,85.9,208.8,51.5,low,False
 caf-coraz-n-5bdb,Café Corazón,5911 Main Street,cafe,39.02009,-94.58752,0.691,forecast,0,0,,,,0.691,15.2,75.8,195.3,47.2,low,False
@@ -54,8 +55,8 @@ the-roasterie-7a94,The Roasterie,6223 Brookside Boulevard,cafe,39.01467,-94.5907
 eleos-coffee-69fb,Eleos Coffee,3401 Independence Avenue,cafe,39.10582,-94.54164,0.69,forecast,0,0,,,,0.69,11.5,67.4,173.9,17.6,low,False
 design-co-op-e747,Design Co-op,210 West 19th Terrace,coworking,39.09047,-94.58664,0.69,forecast,0,0,,,,0.69,11.1,97.4,223.7,29.6,low,False
 starbucks-ffdb,Starbucks,1571 Main Street,cafe,39.09465,-94.58329,0.687,forecast,0,0,,,,0.687,18.8,139.4,301.3,31.2,medium,False
-ph-coffee-8745,PH Coffee,2200 Lexington Avenue,cafe,39.11118,-94.55546,0.687,forecast,0,0,,,,0.687,18.1,99.6,239.1,38.9,medium,False
 thou-mayest-nelson-atkins-c677,Thou Mayest - Nelson Atkins,4525 Oak St,cafe,39.04559,-94.5802,0.686,forecast,0,0,,,,0.686,18.1,159.3,324.5,86.9,medium,False
+ph-coffee-8745,PH Coffee,2200 Lexington Avenue,cafe,39.11118,-94.55546,0.686,forecast,0,0,,,,0.686,17.9,99.6,239.1,38.6,medium,False
 mildreds-136e,Mildreds,908 Baltimore Ave Ste 103,cafe,39.10325,-94.58431,0.684,forecast,0,0,,,,0.684,16.8,111.0,270.9,41.6,medium,False
 starbucks-7e09,Starbucks,1930 Diamond Parkway,cafe,39.14505,-94.55809,0.681,forecast,0,0,,,,0.681,20.3,142.0,292.7,18.9,low,False
 1888-coffee-house-d606,1888 Coffee House,3504 Gillham Road,cafe,39.06325,-94.58138,0.681,forecast,0,0,,,,0.681,17.2,110.4,253.2,37.0,medium,False
@@ -71,8 +72,8 @@ mildreds-coffeehouse-6d22,Mildreds Coffeehouse,920 Main St,cafe,39.10302,-94.583
 the-lobby-market-8c5f,The Lobby Market,1228 Baltimore Ave,cafe,39.09881,-94.58477,0.666,forecast,0,0,,,,0.666,23.1,138.5,281.9,66.8,low,False
 goat-hill-coffee-soda-768a,Goat Hill Coffee & Soda,811 West 17th Street,cafe,39.09294,-94.59361,0.664,forecast,0,0,,,,0.664,15.8,80.0,190.7,26.3,low,False
 filling-station-80e1,Filling Station,1010 Westport Rd,cafe,39.05072,-94.59805,0.664,forecast,0,0,,,,0.664,14.2,63.6,167.4,36.3,medium,False
-hitides-coffee-22e9,HITIDES Coffee,519 East 18th Street,cafe,39.09144,-94.57689,0.663,forecast,0,0,,,,0.663,14.6,72.6,185.8,30.6,medium,False
 scooter-s-coffee-1c43,Scooter's Coffee,2600 Burlington Street,cafe,39.14782,-94.58071,0.662,forecast,0,0,,,,0.662,15.4,82.2,211.2,17.7,medium,False
+hitides-coffee-22e9,HITIDES Coffee,519 East 18th Street,cafe,39.09144,-94.57689,0.662,forecast,0,0,,,,0.662,14.5,72.6,185.7,30.6,medium,False
 starbucks-9cf9,Starbucks,1701 West 39th Street,cafe,39.05709,-94.60521,0.661,forecast,0,0,,,,0.661,13.6,74.5,189.1,38.2,medium,False
 two-sugars-coffee-e202,Two Sugars Coffee,1412 Westport Rd,cafe,39.05024,-94.60384,0.658,forecast,0,0,,,,0.658,12.4,75.6,192.9,35.3,low,False
 the-nook-cafe-44f2,The Nook Cafe,14 West 10th Street,cafe,39.10282,-94.5838,0.656,forecast,0,0,,,,0.656,20.8,148.2,311.4,63.4,low,False
@@ -106,7 +107,6 @@ capital-one-caf-0996,Capital One Café,430 Nichols Rd,cafe,39.0414,-94.59282,0.6
 red-wheat-baking-co-8ece,Red Wheat Baking Co,1515 Wyandotte St,cafe,39.09568,-94.58504,0.636,forecast,0,0,,,,0.636,19.1,133.0,268.9,31.7,low,False
 pirate-s-bone-burger-8df2,PIRATE'S BONE BURGER,2000 Main St,cafe,39.08895,-94.58388,0.636,forecast,0,0,,,,0.636,18.9,137.6,298.1,31.2,low,False
 snack-shack-kc-50a5,Snack Shack KC,3112 Strong Ave,cafe,39.07536,-94.6655,0.636,forecast,0,0,,,,0.636,17.0,91.8,215.0,40.6,low,False
-black-coffee-shop-479f,Black Coffee Shop,,cafe,39.0922,-94.56159,0.632,forecast,0,0,,,,0.632,19.9,145.3,309.2,22.6,low,False
 cafe-nerman-7b8c,Cafe Nerman,4415 Warwick Blvd,cafe,39.04673,-94.58401,0.632,forecast,0,0,,,,0.632,19.7,156.5,322.8,26.6,low,False
 charmed-house-cafe-e328,Charmed House Cafe,1331 Union Ave,cafe,39.10239,-94.6012,0.631,forecast,0,0,,,,0.631,20.3,121.7,267.4,19.9,low,False
 kaf-coffee-bar-48a3,KAF Coffee Bar,170 E 19th St,cafe,39.08916,-94.58771,0.631,forecast,0,0,,,,0.631,18.3,131.2,290.6,28.0,low,False
@@ -164,7 +164,7 @@ mcdonald-s-f64a,McDonald's,3741 Broadway Boulevard,other,39.05895,-94.59024,0.58
 banksia-south-plaza-865e,Banksia South Plaza,4800 Main St Ste 103,cafe,39.039,-94.58735,0.585,forecast,0,0,,,,0.585,11.0,69.2,188.4,21.9,low,False
 mcdonald-s-42be,McDonald's,4101 Kansas Avenue,other,39.08903,-94.67617,0.584,forecast,0,0,,,,0.584,10.0,121.9,300.7,19.1,medium,False
 workbench-coffee-labs-65fe,Workbench Coffee Labs,3305 Terrace St,cafe,39.06732,-94.60085,0.584,forecast,0,0,,,,0.584,10.0,64.8,165.6,22.7,medium,False
-mcdonald-s-0620,McDonald's,5347 Independence Avenue,other,39.10496,-94.51965,0.583,forecast,0,0,,,,0.583,9.8,119.6,296.0,18.2,medium,False
+mcdonald-s-0620,McDonald's,5347 Independence Avenue,other,39.10496,-94.51965,0.583,forecast,0,0,,,,0.583,9.8,119.4,296.0,18.2,medium,False
 burger-king-93dd,Burger King,4351 Blue Parkway,other,39.03417,-94.53437,0.582,forecast,0,0,,,,0.582,9.0,97.3,263.4,21.3,low,False
 mcdonald-s-a29e,McDonald's,3725 State Avenue,other,39.11624,-94.67235,0.581,forecast,0,0,,,,0.581,9.9,116.5,296.1,25.2,medium,False
 adhdiy-craft-cafe-b02f,ADHDIY Craft Cafe,1501 W 12th St,cafe,39.10023,-94.60261,0.58,forecast,0,0,,,,0.58,11.3,61.9,153.7,16.9,low,False
