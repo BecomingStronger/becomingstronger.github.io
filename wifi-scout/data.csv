@@ -29,6 +29,7 @@ filling-station-coffee-20b3,Filling Station Coffee,2980 McGee Trafficway,cafe,39
 mildred-s-43f0,Mildred's,1901 Wyandotte Street,cafe,39.09082,-94.58585,0.768,forecast,0,0,,,,0.768,19.8,121.5,264.7,28.5,high,False
 hi-hat-coffee-b5ac,Hi Hat Coffee,5012 State Line Rd,cafe,39.03711,-94.60762,0.768,forecast,0,0,,,,0.768,17.2,70.9,174.9,28.3,high,False
 splitlog-coffee-co-4534,Splitlog Coffee Co.,548 Central Avenue,cafe,39.10288,-94.62411,0.757,forecast,0,0,,,,0.757,16.4,103.1,252.6,43.5,medium,False
+garden-house-cafe-6f3d,Garden House Cafe,1639 Southwest Boulevard,cafe,39.05858,-94.63344,0.755,forecast,0,0,,,,0.755,15.5,72.7,166.9,28.9,medium,False
 opera-house-coffee-food-emporium-2f11,Opera House Coffee & Food Emporium,500 Walnut St,cafe,39.10841,-94.5818,0.753,forecast,0,0,,,,0.753,14.0,79.5,197.3,40.7,high,False
 blip-coffee-roasters-d324,Blip Coffee Roasters,1301 Woodswether Road,cafe,39.1079,-94.59974,0.75,forecast,0,0,,,,0.75,16.0,114.9,261.4,19.0,high,False
 starbucks-ecc4,Starbucks,6304 Brookside Plaza,cafe,39.01358,-94.59087,0.746,forecast,0,0,,,,0.746,15.3,85.1,209.4,38.5,medium,False
@@ -37,6 +38,7 @@ spark-kansas-city-bc39,Spark Kansas City,1475 Walnut Street,coworking,39.09652,-
 java-garage-llc-9128,Java Garage LLC,1323 West 13th Street,cafe,39.09956,-94.60104,0.736,forecast,0,0,,,,0.736,13.5,74.4,178.2,21.3,medium,False
 front-range-coffee-53ab,Front Range Coffee,2718 Shawnee Mission Parkway,cafe,39.03356,-94.61727,0.736,forecast,0,0,,,,0.736,12.8,74.3,183.6,25.3,medium,False
 pt-s-coffee-08a6,PT's Coffee,310 Southwest Boulevard,cafe,39.0885,-94.58809,0.733,forecast,0,0,,,,0.733,13.1,67.8,158.0,21.7,medium,False
+two-sugars-coffee-e202,Two Sugars Coffee,1412 Westport Rd,cafe,39.05024,-94.60384,0.731,forecast,0,0,,,,0.731,11.3,64.5,164.0,32.3,medium,False
 oddly-correct-e5f9,Oddly Correct,4141 Troost Avenue,cafe,39.05084,-94.57209,0.729,forecast,0,0,,,,0.729,12.9,72.0,173.5,35.6,medium,False
 core-coffee-eatery-3f2c,Core Coffee & Eatery,546 Olive Street,cafe,39.1069,-94.55384,0.717,forecast,0,0,,,,0.717,12.8,72.9,167.8,22.0,medium,False
 the-stables-kck-8f09,The Stables KCK,1303 Central Avenue,coworking,39.10375,-94.64389,0.711,forecast,0,0,,,,0.711,12.6,97.9,231.2,60.2,low,False
@@ -75,7 +77,6 @@ filling-station-80e1,Filling Station,1010 Westport Rd,cafe,39.05072,-94.59805,0.
 scooter-s-coffee-1c43,Scooter's Coffee,2600 Burlington Street,cafe,39.14782,-94.58071,0.662,forecast,0,0,,,,0.662,15.4,82.2,211.2,17.7,medium,False
 hitides-coffee-22e9,HITIDES Coffee,519 East 18th Street,cafe,39.09144,-94.57689,0.662,forecast,0,0,,,,0.662,14.5,72.6,185.7,30.6,medium,False
 starbucks-9cf9,Starbucks,1701 West 39th Street,cafe,39.05709,-94.60521,0.661,forecast,0,0,,,,0.661,13.6,74.5,189.1,38.2,medium,False
-two-sugars-coffee-e202,Two Sugars Coffee,1412 Westport Rd,cafe,39.05024,-94.60384,0.658,forecast,0,0,,,,0.658,12.4,75.6,192.9,35.3,low,False
 the-nook-cafe-44f2,The Nook Cafe,14 West 10th Street,cafe,39.10282,-94.5838,0.656,forecast,0,0,,,,0.656,20.8,148.2,311.4,63.4,low,False
 the-roasterie-caf-6767,The Roasterie Café,2401 Gillham Rd,cafe,39.08395,-94.57748,0.655,forecast,0,0,,,,0.655,21.5,131.3,271.9,60.9,low,False
 pt-s-coffee-roasting-company-4ce4,PT's Coffee Roasting Company,1310 Baltimore Avenue,cafe,39.09815,-94.58455,0.655,forecast,0,0,,,,0.655,13.0,73.3,168.4,35.7,low,False
@@ -100,7 +101,6 @@ shang-s-tea-house-b006,Shang's Tea House,2450 Grand Blvd #106,cafe,39.08316,-94.
 the-roasterie-caf-children-s-mercy-broad-e376,The Roasterie Café | Children’s Mercy Broadway,3101 Broadway Blvd,cafe,39.07063,-94.58997,0.639,forecast,0,0,,,,0.639,20.7,152.1,319.5,60.1,low,False
 spokes-cafe-c484,Spokes Cafe,,cafe,39.10187,-94.58293,0.639,forecast,0,0,,,,0.639,18.1,105.5,252.5,40.7,low,False
 tea-market-4dcb,Tea Market,329 E 55th St,cafe,39.02743,-94.58353,0.639,forecast,0,0,,,,0.639,18.1,111.8,272.1,47.8,low,False
-garden-house-cafe-6f3d,Garden House Cafe,1639 Southwest Boulevard,cafe,39.05858,-94.63344,0.639,forecast,0,0,,,,0.639,15.8,78.5,181.3,29.6,medium,False
 over-there-cafe-2822,Over There Cafe,2 Memorial Dr,cafe,39.08099,-94.58652,0.638,forecast,0,0,,,,0.638,19.7,152.3,326.1,61.5,medium,False
 carmen-s-cafe-a8cd,Carmen's Cafe,,cafe,39.01359,-94.59046,0.638,forecast,0,0,,,,0.638,18.8,85.9,219.1,42.0,low,False
 capital-one-caf-0996,Capital One Café,430 Nichols Rd,cafe,39.0414,-94.59282,0.637,forecast,0,0,,,,0.637,17.6,131.7,303.5,43.0,low,False
