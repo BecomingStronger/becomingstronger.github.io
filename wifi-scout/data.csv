@@ -9,11 +9,12 @@ kansas-city-public-library-north-east-br-ddb6,Kansas City Public Library: North-
 north-kansas-city-public-library-fcba,North Kansas City Public Library,2251 Howell Street,library,39.14483,-94.57225,0.881,forecast,0,0,,,,0.881,34.6,146.4,340.2,106.5,high,False
 southeast-branch-kansas-city-public-libr-cd50,Southeast Branch Kansas City Public Library,6242 Swope Pkwy,library,39.01235,-94.54282,0.877,forecast,0,0,,,,0.877,33.3,135.0,322.3,97.4,high,False
 kansas-city-public-library-westport-bran-7ed6,Kansas City Public Library - Westport Branch,118 Westport Road,library,39.05463,-94.58833,0.861,forecast,0,0,,,,0.861,29.3,110.0,297.7,81.8,high,False
-crows-coffee-08a7,Crows Coffee,304 East 51st Street,cafe,39.03495,-94.58372,0.857,measured,1,0,445.4,282.3,2026-12,0.475,4.7,49.7,135.9,10.7,low,False
+crows-coffee-08a7,Crows Coffee,304 East 51st Street,cafe,39.03495,-94.58372,0.857,measured,2,0,339.8,270.9,2026-12,0.475,4.7,49.7,135.9,10.7,low,False
 minsky-s-pizza-city-market-f418,Minsky's Pizza City Market,"427 MAIN ST, KANSAS CITY, MO, 64105",other,39.1088,-94.58295,0.852,measured,1,0,50.1,62.9,2026-12,0.286,2.8,37.5,137.8,10.0,low,False
 industrious-1225,Industrious,420 Nichols Rd  Fl 2,coworking,39.0415,-94.59234,0.808,forecast,0,0,,,,0.808,31.2,157.2,305.4,96.3,medium,False
 regus-ca05,Regus,,coworking,39.10351,-94.58449,0.808,forecast,0,0,,,,0.808,28.8,162.7,319.8,101.8,medium,False
 messenger-coffee-co-ibis-bakery-5d71,Messenger Coffee Co. + Ibis Bakery,1624 Grand Boulevard,cafe,39.09349,-94.58151,0.803,forecast,0,0,,,,0.803,23.9,153.4,303.8,47.9,high,False
+filling-station-80e1,Filling Station,1010 Westport Rd,cafe,39.05072,-94.59805,0.801,forecast,0,0,,,,0.801,21.0,120.1,264.7,71.7,medium,False
 sway-coffee-roasters-16fc,Sway Coffee Roasters,2700 W 43rd Ave,cafe,39.05046,-94.61675,0.798,forecast,0,0,,,,0.798,21.6,151.0,304.3,66.3,medium,False
 starbucks-9dc8,Starbucks,4200 Shawnee Mission Parkway,cafe,39.02931,-94.63387,0.795,forecast,0,0,,,,0.795,20.2,169.1,340.4,74.6,medium,False
 anchor-island-coffee-1fe5,Anchor Island Coffee,4101 Troost Avenue,cafe,39.0524,-94.57212,0.793,forecast,0,0,,,,0.793,21.2,136.5,287.6,71.0,high,False
@@ -76,7 +77,6 @@ kansas-city-kansas-public-library-b593,"Kansas City, Kansas Public Library",625 
 mildreds-coffeehouse-6d22,Mildreds Coffeehouse,920 Main St,cafe,39.10302,-94.58326,0.669,forecast,0,0,,,,0.669,20.8,125.1,280.3,50.9,medium,False
 the-lobby-market-8c5f,The Lobby Market,1228 Baltimore Ave,cafe,39.09881,-94.58477,0.666,forecast,0,0,,,,0.666,23.1,138.5,281.9,66.8,low,False
 goat-hill-coffee-soda-768a,Goat Hill Coffee & Soda,811 West 17th Street,cafe,39.09294,-94.59361,0.664,forecast,0,0,,,,0.664,15.8,80.0,190.7,26.3,low,False
-filling-station-80e1,Filling Station,1010 Westport Rd,cafe,39.05072,-94.59805,0.664,forecast,0,0,,,,0.664,14.2,63.6,167.4,36.3,medium,False
 scooter-s-coffee-1c43,Scooter's Coffee,2600 Burlington Street,cafe,39.14782,-94.58071,0.662,forecast,0,0,,,,0.662,15.4,82.2,211.2,17.7,medium,False
 hitides-coffee-22e9,HITIDES Coffee,519 East 18th Street,cafe,39.09144,-94.57689,0.662,forecast,0,0,,,,0.662,14.5,72.6,185.7,30.6,medium,False
 starbucks-9cf9,Starbucks,1701 West 39th Street,cafe,39.05709,-94.60521,0.661,forecast,0,0,,,,0.661,13.6,74.5,189.1,38.2,medium,False
